@@ -1,0 +1,21 @@
+class Solution {
+    /**
+     * @param {number[]} nums
+     * @param {number} target
+     * @return {number[]}
+     */
+    twoSum(nums, target) {
+        // count 5
+        const count = new Map()
+        for (let i = 0; i < nums.length; i++) {
+            const diff = target - nums[i]
+            if (count.has(diff)) {
+                return [count.get(diff), i]
+            }
+            else {
+                count.set(nums[i], i)
+            }
+        } 
+        
+    }
+}
